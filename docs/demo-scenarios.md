@@ -6,7 +6,7 @@ This document describes the main customer support scenarios tested in the AI Sup
 
 **Customer message:**
 
-"Where is my order #10026?"
+"Where is my order #ORDER-EXAMPLE?"
 
 **System behavior:**
 - Identifies the request as an order inquiry.
@@ -87,7 +87,7 @@ This document describes the main customer support scenarios tested in the AI Sup
 
 **Customer message:**
 
-"I want to complain about the delayed delivery of order #10026. Verification code: 4827."
+"I want to complain about the delayed delivery of order #ORDER-EXAMPLE. Verification code: ****."
 
 **System behavior:**
 - Routes the request to Complaints.
@@ -98,7 +98,7 @@ This document describes the main customer support scenarios tested in the AI Sup
 
 **Result:** Successfully registered a complaint.
 
-Example ticket reference: `T-1796117404590`.
+Example ticket reference: `TICKET-EXAMPLE`.
 
 ### Security test
 
