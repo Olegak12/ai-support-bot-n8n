@@ -71,3 +71,9 @@ Some conversational edge cases and production integrations remain outside the cu
 ## Portfolio
 
 See the project documentation and demonstration materials in this repository.
+
+## Workflow Architecture
+
+The main n8n workflow showing the complete AI support system, including message classification, department routing and specialized AI agents.
+
+![AI Support Bot Architecture](screenshots/main-workflow.png)
