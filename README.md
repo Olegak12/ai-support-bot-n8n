@@ -85,3 +85,17 @@ Example of a customer interaction with the AI Support Bot.
 The system understands customer requests, routes them to the appropriate department and generates context-aware responses.
 
 ![Telegram Bot Demo](screenshots/telegram-demo.png)
+
+## Documentation
+
+- [Demonstration Scenarios](docs/demo-scenarios.md)
+
+## Screenshots
+
+### Workflow Architecture
+
+![Main Workflow](screenshots/main-workflow.png)
+
+### Telegram Bot Demonstration
+
+![Telegram Demo](screenshots/telegram-demo.png)
