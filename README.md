@@ -76,6 +76,8 @@ See the project documentation and demonstration materials in this repository.
 
 The main n8n workflow showing the complete AI support system, including message classification, department routing and specialized AI agents.
 
+![AI Support Bot Architecture](screenshots/main-workflow.png)
+
 ## Telegram Bot Demonstration
 
 Example of a customer interaction with the AI Support Bot.
@@ -83,5 +85,3 @@ Example of a customer interaction with the AI Support Bot.
 The system understands customer requests, routes them to the appropriate department and generates context-aware responses.
 
 ![Telegram Bot Demo](screenshots/telegram-demo.png)
-
-![AI Support Bot Architecture](screenshots/main-workflow.png)
